@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://ronaldosiuuuuu.github.io/Ater/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/profile/header-dark.png">
-      <img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/profile/header-light.png" width="100%" alt="ronaldosiuuuuu — 브라우저에서 바로 하는 대전 게임 「에테르」를 만든다">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+      <img src="assets/header-light.png" width="100%" alt="ronaldosiuuuuu — 브라우저에서 바로 하는 대전 게임 「에테르」를 만듭니다">
     </picture>
   </a>
 </p>
@@ -26,13 +26,14 @@
 <td width="260" align="center" valign="top"><a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/01-title.jpg" width="240" alt="에테르 시작 화면"></a></td>
 <td valign="top">
 
-**에테르 (AETHER)** — [바로 하기](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 지금*  
-<sub>설치 없이 브라우저에서 바로 하는 대전 게임 · 휴대폰과 컴퓨터 모두</sub>
+**에테르 (AETHER)** — [지금 하기](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 지금*  
+<sub>맥스 세계관의 캐릭터를 이용해 전투하는 브라우저 아레나 게임입니다. 설치 없이 휴대폰 · PC에서 바로 가능합니다.</sub>
 
-- 캐릭터 **134명**으로 싸우는 실시간 대전 · 2대2 태그매치 · 레이드
-- 층을 오르며 권능과 장비를 모으는 **등반**(시너지 38종 · 지켜보는 존재 224)
-- 가방에 유물을 끼워 맞추며 35층을 내려가는 **떨어지는 나락**(유물 300)
-- 카드로 겨루는 **유희**, 친구와 방을 만들어 같이 하는 **함께 하기**
+- 캐릭터 **134명**으로 싸우는 대전입니다. 1대1부터 팀전 · 3대3 태그매치 · 점령전 · 레이드(보스 31종)까지 있습니다.
+- **등반**: 층을 오르며 권능과 장비를 모읍니다. 시너지 38종이 있고, 일곱 진영의 존재 224가 싸움을 지켜봅니다.
+- **떨어지는 나락**: 혼자 내려가는 35층입니다. 유물 300종과 석판을 가방에 놓아 세트 효과를 맞춥니다.
+- **유희**: 카드 8장과 무기 2개로 덱을 짜서 겨루는 카드 결투입니다.
+- **함께 하기**: 방 코드나 초대 링크로 친구와 같이 합니다.
 
 </td>
 </tr></table>
@@ -45,41 +46,43 @@
 <table>
 <tr>
 <td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/10-home-pc.jpg" width="400" alt="홈"><br><sub>홈</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/03-battle-pc.jpg" width="400" alt="대전"><br><sub>대전</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/03-battle-pc.jpg" width="400" alt="1대1 전투"><br><sub>1대1 전투</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/08-narak-pc.jpg" width="400" alt="떨어지는 나락"><br><sub>떨어지는 나락 · 가방</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/09-narak-fight.jpg" width="400" alt="나락의 싸움"><br><sub>떨어지는 나락 · 싸움</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/08-narak-pc.jpg" width="400" alt="떨어지는 나락"><br><sub>떨어지는 나락 · 상점과 가방</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/05-raid.jpg" width="400" alt="레이드"><br><sub>레이드</sub></td>
 </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>🛠️ 만드는 방식</b></summary>
+<summary><b>🛠️ 만든 방식</b></summary>
 
-- **빌드 없음** — 순수 JavaScript와 Canvas 2D만 쓴다. 파일을 올리면 그대로 돈다.
-- **오프라인에서도** — 한 번 열면 인터넷이 없어도 켜진다.
-- **함께 하기** — 기기끼리 바로 이어서 한다(방장 기기에서 판이 돈다).
-- **올릴 때마다 자동 점검** — 대전 결과 지문, 카드 효과, 나락 자동 진행, 화면 넘침을 매번 확인한다.
+- 빌드 없는 순수 JavaScript + Canvas 2D입니다. 파일을 올리면 그대로 돌아갑니다.
+- 한 번 열어 두면 오프라인에서도 켜집니다. 홈 화면에 추가하면 앱처럼 쓸 수 있습니다.
+- 함께 하기는 서버 없이 기기끼리 바로 잇습니다.
+- 기록은 그 기기의 브라우저에 저장됩니다.
 
 </details>
 
 <details>
 <summary><b>🗺️ 지나온 길</b></summary>
 
-| 판 | 무엇이 들어왔나 |
+| 판 | 추가된 것 |
 | :-- | :-- |
-| **5.x** | 나락 유물 300 · 고유 유물 · 상점 손질 · 컴퓨터와 휴대폰 화면 맞춤 |
-| **4.x** | 화면을 통째로 새로 짬 · 떨어지는 나락 |
-| **3.x** | 등반의 주시 · 가호 · 개입 |
-| **2.x** | 등반 시너지 · 권능 레벨 · 함께 등반 · 유희 카드 결투 |
-| **1.x** | 대전 · 태그매치 · 뽑기 · 친구 초대 · 함께 하기 |
+| **5.x** | 나락 유물 300종 · 고유 유물 · 상점 확장 · PC와 휴대폰 화면 최적화 |
+| **4.x** | 새 화면(아래 탭 다섯) · 떨어지는 나락 |
+| **3.x** | 등반의 주시 · 초대 · 가호 |
+| **2.x** | 등반 시너지 · 권능 레벨 · 함께 등반 · 유희 |
+| **1.x** | 대전 · 태그매치 · 레이드 · 뽑기 · 친구 초대 |
+
+자세한 내용은 [변경 기록](https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md)에 있습니다.
 
 </details>
 
 ---
 
 <p align="center">
-  <sub>© ronaldosiuuuuu · 에테르는 계속 고쳐지는 중이다</sub>
+  <sub>© 2026 ronaldosiuuuuu</sub>
 </p>
