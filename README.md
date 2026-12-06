@@ -21,20 +21,10 @@
 <details open>
 <summary><b>🎮 Project</b></summary>
 
-<table><tr>
-<td width="260" align="center" valign="top"><a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/01-title.jpg" width="240" alt="에테르 타이틀 화면"></a></td>
-<td valign="top">
-
-**에테르 (AETHER)** — [플레이](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 현재*  
-<sub>맥스 세계관 IP 기반의 실시간 액션 아레나 게임. 현재 웹(PWA)으로 서비스 중이며 모바일 앱 · 데스크톱 프로그램 출시를 목표로 개발하고 있습니다.</sub>
-
-- **PvP · PvE 대전**: 플레이어블 캐릭터 134종, 1v1 ~ 5v5 팀전, 3v3 태그매치, 점령전, 레이드(보스 31종)
-- **로그라이크**: 빌드 중심의 「등반」(시너지 38종)과 그리드 인벤토리 기반의 「떨어지는 나락」(유물 300종 · 35층)
-- **카드 배틀**: 동시 턴제 덱 빌딩 모드 「유희」(카드 72종)
-- **멀티플레이**: 호스트 권위 방식의 WebRTC P2P, 방 코드 · 초대 링크 매치메이킹
-
-</td>
-</tr></table>
+<p align="center">
+  <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="assets/aether.png" width="100%" alt="에테르 (AETHER) — 실시간 액션 아레나 게임. 캐릭터 134종 · 레이드 보스 31종 · 유물 300종 · 시너지 38종 · 카드 72종 · 35층"></a>
+</p>
+<p align="center"><a href="https://ronaldosiuuuuu.github.io/Ater/">플레이</a> · <a href="https://github.com/ronaldosiuuuuu/Ater">저장소</a> · <i>2026 – 현재</i></p>
 
 </details>
 
