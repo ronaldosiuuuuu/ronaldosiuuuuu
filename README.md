@@ -1,13 +1,13 @@
 <p align="center">
   <a href="https://ronaldosiuuuuu.github.io/Ater/">
-    <img src="assets/header.png" width="100%" alt="ronaldosiuuuuu — 브라우저 게임 「에테르」를 만듭니다">
+    <img src="assets/header.png" width="100%" alt="ronaldosiuuuuu — 게임 「에테르」 개발">
   </a>
 </p>
 
 <p align="center">
   <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://img.shields.io/badge/Play-%EC%97%90%ED%85%8C%EB%A5%B4%20(AETHER)-5000FF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/ronaldosiuuuuu/Ater"><img src="https://img.shields.io/badge/Repo-Ater-140716?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-5.1.1-28007F?style=flat-square"></a><br>
+  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-5.2.0-28007F?style=flat-square"></a><br>
   <img src="https://img.shields.io/badge/JavaScript-Game-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Canvas-2D-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS-UI-1572B6?style=flat-square&logo=css&logoColor=white">
@@ -26,13 +26,12 @@
 <td valign="top">
 
 **에테르 (AETHER)** — [플레이](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 현재*  
-<sub>맥스 세계관의 캐릭터로 전투하는 브라우저 아레나 게임입니다. 설치 없이 모바일 · PC에서 바로 플레이할 수 있습니다.</sub>
+<sub>맥스 세계관 IP 기반의 실시간 액션 아레나 게임. 현재 웹(PWA)으로 서비스 중이며, 모바일 앱 · 데스크톱 프로그램 출시를 목표로 개발하고 있습니다.</sub>
 
-- **대전**: 캐릭터 134명. 1대1, 팀전, 3대3 태그매치, 점령전, 레이드(보스 31종)를 지원합니다.
-- **등반**: 층을 오르며 권능과 장비를 획득하는 로그라이크 모드입니다. 시너지 38종.
-- **떨어지는 나락**: 35층 구성의 1인 전용 모드입니다. 유물 300종을 가방에 배치해 세트 효과를 완성합니다.
-- **유희**: 카드 8장과 무기 2개로 덱을 구성하는 카드 결투입니다.
-- **멀티플레이**: 방 코드 또는 초대 링크로 접속하며, P2P로 연결됩니다.
+- **PvP · PvE 대전**: 플레이어블 캐릭터 134종, 1v1 ~ 5v5 팀전, 3v3 태그매치, 점령전, 레이드(보스 31종)
+- **로그라이크**: 빌드 중심의 「등반」(시너지 38종)과 그리드 인벤토리 기반의 「떨어지는 나락」(유물 300종 · 35층)
+- **카드 배틀**: 동시 턴제 덱 빌딩 모드 「유희」(카드 72종)
+- **멀티플레이**: 호스트 권위 방식의 WebRTC P2P, 방 코드 · 초대 링크 매치메이킹
 
 </td>
 </tr></table>
@@ -58,10 +57,19 @@
 <details>
 <summary><b>🛠️ Tech Stack</b></summary>
 
-- **게임**: JavaScript + Canvas 2D. UI는 HTML · CSS로 구현했습니다. 빌드 과정 없이 정적 파일만으로 배포됩니다.
-- **테스트**: Python과 Node.js 기반의 자동화 테스트가 커밋마다 CI에서 실행됩니다.
-- **오프라인 · 네트워크**: PWA로 오프라인 실행을 지원하고, 멀티플레이는 WebRTC 기반 P2P로 동작합니다.
-- **저장**: 플레이 데이터는 해당 기기의 브라우저에 저장됩니다.
+- **클라이언트**: Vanilla JavaScript + Canvas 2D, HTML · CSS UI 레이어. 번들러 없는 zero-build 구조
+- **시뮬레이션**: 렌더링과 분리된 시드 기반 결정론적 전투 로직
+- **네트워크**: WebRTC DataChannel P2P(호스트 권위 방식)
+- **오프라인**: Service Worker 기반 PWA
+- **테스트 · CI**: Playwright(Python) E2E, Node.js 시뮬레이션 테스트, 해시 기반 회귀 테스트, GitHub Actions, Dependabot
+
+</details>
+
+<details>
+<summary><b>🚀 Roadmap</b></summary>
+
+- **현재**: 웹(PWA) 서비스 — 모바일 · 데스크톱 브라우저 지원
+- **목표**: 모바일 앱(Android · iOS)과 데스크톱 프로그램(Windows · macOS) 패키징 및 스토어 배포
 
 </details>
 
@@ -70,11 +78,11 @@
 
 | 버전 | 주요 변경 사항 |
 | :-- | :-- |
-| **5.x** | 나락 유물 300종 · 고유 유물 · 상점 확장 · PC/모바일 레이아웃 최적화 |
-| **4.x** | UI 전면 개편 · 신규 모드 「떨어지는 나락」 |
-| **3.x** | 등반 「주시」 시스템(초대 · 가호 · 개입) |
-| **2.x** | 등반 시너지 · 권능 레벨 · 협동 등반 · 유희(카드 결투) |
-| **1.x** | 대전 · 태그매치 · 레이드 · 뽑기 · 친구 초대 |
+| **5.x** | 나락 콘텐츠 확장(유물 300종 · 고유 유물 · 상점) · 반응형 레이아웃 · 픽셀 아트 스타일 UI |
+| **4.x** | UI 아키텍처 전면 리빌딩 · 신규 로그라이크 모드 「떨어지는 나락」 |
+| **3.x** | 등반 관전자 NPC 시스템 「주시」 |
+| **2.x** | 시너지 시스템 · 협동 등반 · 카드 배틀 모드 「유희」 |
+| **1.x** | 코어 전투 · 태그매치 · 레이드 · 가챠 · P2P 멀티플레이 |
 
 전체 내역은 [CHANGELOG](https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md)에서 확인할 수 있습니다.
 
