@@ -1,16 +1,13 @@
 <p align="center">
   <a href="https://ronaldosiuuuuu.github.io/Ater/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-      <img src="assets/header-light.png" width="100%" alt="ronaldosiuuuuu — 브라우저에서 바로 하는 대전 게임 「에테르」를 만듭니다">
-    </picture>
+    <img src="assets/header.png" width="100%" alt="ronaldosiuuuuu — 브라우저 게임 「에테르」를 만듭니다">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://img.shields.io/badge/Play-%EC%97%90%ED%85%8C%EB%A5%B4%20(AETHER)-B5573A?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://github.com/ronaldosiuuuuu/Ater"><img src="https://img.shields.io/badge/Repo-Ater-15130F?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-5.1.0-6B6660?style=flat-square"></a><br>
+  <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://img.shields.io/badge/Play-%EC%97%90%ED%85%8C%EB%A5%B4%20(AETHER)-5000FF?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/ronaldosiuuuuu/Ater"><img src="https://img.shields.io/badge/Repo-Ater-140716?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-5.1.1-28007F?style=flat-square"></a><br>
   <img src="https://img.shields.io/badge/JavaScript-Game-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Canvas-2D-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS-UI-1572B6?style=flat-square&logo=css&logoColor=white">
