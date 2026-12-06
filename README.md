@@ -22,20 +22,20 @@
 ---
 
 <details open>
-<summary><b>🎮 지금 만드는 것</b></summary>
+<summary><b>🎮 Project</b></summary>
 
 <table><tr>
-<td width="260" align="center" valign="top"><a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/01-title.jpg" width="240" alt="에테르 시작 화면"></a></td>
+<td width="260" align="center" valign="top"><a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://raw.githubusercontent.com/ronaldosiuuuuu/Ater/main/docs/screens/01-title.jpg" width="240" alt="에테르 타이틀 화면"></a></td>
 <td valign="top">
 
-**에테르 (AETHER)** — [지금 하기](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 지금*  
-<sub>맥스 세계관의 캐릭터를 이용해 전투하는 브라우저 아레나 게임입니다. 설치 없이 휴대폰 · PC에서 바로 가능합니다.</sub>
+**에테르 (AETHER)** — [플레이](https://ronaldosiuuuuu.github.io/Ater/) · [저장소](https://github.com/ronaldosiuuuuu/Ater) · *2026 – 현재*  
+<sub>맥스 세계관의 캐릭터로 전투하는 브라우저 아레나 게임입니다. 설치 없이 모바일 · PC에서 바로 플레이할 수 있습니다.</sub>
 
-- 캐릭터 **134명**으로 싸우는 대전입니다. 1대1부터 팀전 · 3대3 태그매치 · 점령전 · 레이드(보스 31종)까지 있습니다.
-- **등반**: 층을 오르며 권능과 장비를 모읍니다. 시너지 38종이 있고, 일곱 진영의 존재 224가 싸움을 지켜봅니다.
-- **떨어지는 나락**: 혼자 내려가는 35층입니다. 유물 300종과 석판을 가방에 놓아 세트 효과를 맞춥니다.
-- **유희**: 카드 8장과 무기 2개로 덱을 짜서 겨루는 카드 결투입니다.
-- **함께 하기**: 방 코드나 초대 링크로 친구와 같이 합니다.
+- **대전**: 캐릭터 134명. 1대1, 팀전, 3대3 태그매치, 점령전, 레이드(보스 31종)를 지원합니다.
+- **등반**: 층을 오르며 권능과 장비를 획득하는 로그라이크 모드입니다. 시너지 38종.
+- **떨어지는 나락**: 35층 구성의 1인 전용 모드입니다. 유물 300종을 가방에 배치해 세트 효과를 완성합니다.
+- **유희**: 카드 8장과 무기 2개로 덱을 구성하는 카드 결투입니다.
+- **멀티플레이**: 방 코드 또는 초대 링크로 접속하며, P2P로 연결됩니다.
 
 </td>
 </tr></table>
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><b>🖼️ 화면</b></summary>
+<summary><b>🖼️ Screenshots</b></summary>
 
 <table>
 <tr>
@@ -59,28 +59,27 @@
 </details>
 
 <details>
-<summary><b>🛠️ 만든 방식</b></summary>
+<summary><b>🛠️ Tech Stack</b></summary>
 
-- 게임은 JavaScript + Canvas 2D로 만들었고, 메뉴 화면은 HTML · CSS입니다. 빌드 과정이 없어서 파일을 올리면 그대로 돌아갑니다.
-- 자동 점검 도구는 Python과 Node.js로 만들었습니다. 올릴 때마다 대전 결과 · 카드 효과 · 나락 진행 · 화면을 확인합니다.
-- 한 번 열어 두면 오프라인에서도 켜집니다. 홈 화면에 추가하면 앱처럼 쓸 수 있습니다.
-- 함께 하기는 서버 없이 기기끼리 바로 잇습니다.
-- 기록은 그 기기의 브라우저에 저장됩니다.
+- **게임**: JavaScript + Canvas 2D. UI는 HTML · CSS로 구현했습니다. 빌드 과정 없이 정적 파일만으로 배포됩니다.
+- **테스트**: Python과 Node.js 기반의 자동화 테스트가 커밋마다 CI에서 실행됩니다.
+- **오프라인 · 네트워크**: PWA로 오프라인 실행을 지원하고, 멀티플레이는 WebRTC 기반 P2P로 동작합니다.
+- **저장**: 플레이 데이터는 해당 기기의 브라우저에 저장됩니다.
 
 </details>
 
 <details>
-<summary><b>🗺️ 지나온 길</b></summary>
+<summary><b>🗺️ Changelog</b></summary>
 
-| 판 | 추가된 것 |
+| 버전 | 주요 변경 사항 |
 | :-- | :-- |
-| **5.x** | 나락 유물 300종 · 고유 유물 · 상점 확장 · PC와 휴대폰 화면 최적화 |
-| **4.x** | 새 화면(아래 탭 다섯) · 떨어지는 나락 |
-| **3.x** | 등반의 주시 · 초대 · 가호 |
-| **2.x** | 등반 시너지 · 권능 레벨 · 함께 등반 · 유희 |
+| **5.x** | 나락 유물 300종 · 고유 유물 · 상점 확장 · PC/모바일 레이아웃 최적화 |
+| **4.x** | UI 전면 개편 · 신규 모드 「떨어지는 나락」 |
+| **3.x** | 등반 「주시」 시스템(초대 · 가호 · 개입) |
+| **2.x** | 등반 시너지 · 권능 레벨 · 협동 등반 · 유희(카드 결투) |
 | **1.x** | 대전 · 태그매치 · 레이드 · 뽑기 · 친구 초대 |
 
-자세한 내용은 [변경 기록](https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md)에 있습니다.
+전체 내역은 [CHANGELOG](https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md)에서 확인할 수 있습니다.
 
 </details>
 
