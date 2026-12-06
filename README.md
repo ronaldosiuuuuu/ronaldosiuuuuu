@@ -11,8 +11,10 @@
   <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://img.shields.io/badge/Play-%EC%97%90%ED%85%8C%EB%A5%B4%20(AETHER)-B5573A?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/ronaldosiuuuuu/Ater"><img src="https://img.shields.io/badge/Repo-Ater-15130F?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-5.1.0-6B6660?style=flat-square"></a><br>
-  <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/JavaScript-Game-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Canvas-2D-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS-UI-1572B6?style=flat-square&logo=css&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-Tests-3776AB?style=flat-square&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Build-None-2F7D4F?style=flat-square">
   <img src="https://img.shields.io/badge/Multiplayer-P2P-0A66C2?style=flat-square&logo=webrtc&logoColor=white">
 </p>
@@ -59,7 +61,8 @@
 <details>
 <summary><b>🛠️ 만든 방식</b></summary>
 
-- 빌드 없는 순수 JavaScript + Canvas 2D입니다. 파일을 올리면 그대로 돌아갑니다.
+- 게임은 JavaScript + Canvas 2D로 만들었고, 메뉴 화면은 HTML · CSS입니다. 빌드 과정이 없어서 파일을 올리면 그대로 돌아갑니다.
+- 자동 점검 도구는 Python과 Node.js로 만들었습니다. 올릴 때마다 대전 결과 · 카드 효과 · 나락 진행 · 화면을 확인합니다.
 - 한 번 열어 두면 오프라인에서도 켜집니다. 홈 화면에 추가하면 앱처럼 쓸 수 있습니다.
 - 함께 하기는 서버 없이 기기끼리 바로 잇습니다.
 - 기록은 그 기기의 브라우저에 저장됩니다.
