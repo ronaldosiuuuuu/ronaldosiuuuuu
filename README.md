@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://ronaldosiuuuuu.github.io/Ater/"><img src="https://img.shields.io/badge/Play-%EC%97%90%ED%85%8C%EB%A5%B4%20(AETHER)-5000FF?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/ronaldosiuuuuu/Ater"><img src="https://img.shields.io/badge/Repo-Ater-140716?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-r3-28007F?style=flat-square"></a><br>
+  <a href="https://github.com/ronaldosiuuuuu/Ater/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/Version-r4-28007F?style=flat-square"></a><br>
   <img src="https://img.shields.io/badge/JavaScript-Game-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Canvas-2D-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS-UI-1572B6?style=flat-square&logo=css&logoColor=white">
